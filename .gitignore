@@ -1,0 +1,9 @@
+node_modules/
+web/dist/
+data/
+backup/
+test-results/
+playwright-report/
+.env
+*.log
+audit.csv

@@ -1,0 +1,8 @@
+**/node_modules
+web/dist
+data
+backup
+e2e
+test-results
+.env
+.git
